@@ -1,0 +1,35 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build folders
+bin/
+obj/
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# .NET
+*.cache
+*.pdb
+
+# ASP.NET
+appsettings.*.local.json
+
+# Test results
+TestResults/
+
+# NuGet
+*.nupkg
+packages/
